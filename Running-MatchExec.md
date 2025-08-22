@@ -2,4 +2,4 @@
 
 # Discord Setup
 
-### Recommended Channel Setup
+## Recommended Channel Setup
