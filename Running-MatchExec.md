@@ -15,6 +15,7 @@ docker run -d \
   -v $(pwd)/uploads:/app/public/uploads \
   ghcr.io/slamanna212/matchexec:latest
 ```
+There is also a `docker-compose.yml` file in the repo that can be used. 
 
 ## Unraid App Store
 
