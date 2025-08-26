@@ -6,6 +6,14 @@ include assets for their bot
 
 # Docker Command
 
+`docker run -d \`
+  `--name matchexec \`
+  `-p 3000:3000 \`
+  `-e TZ=UTC \`
+  `-v $(pwd)/app_data:/app/app_data \`
+  `-v $(pwd)/uploads:/app/public/uploads \`
+  `MatchExec`
+
 ## Unraid App Store
 ## TrueNAS Version
 ## Proxmox?
