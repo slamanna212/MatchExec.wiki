@@ -17,5 +17,11 @@ docker run -d \
 ```
 
 ## Unraid App Store
+
+https://forums.unraid.net/topic/57181-docker-faq/#comment-566084
+
 ## TrueNAS Version
+
+https://apps.truenas.com/getting-started/contributing-to-apps/
+
 ## Proxmox?
