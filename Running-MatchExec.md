@@ -13,7 +13,7 @@ docker run -d \
   -e TZ=UTC \
   -v $(pwd)/app_data:/app/app_data \
   -v $(pwd)/uploads:/app/public/uploads \
-  docker pull ghcr.io/slamanna212/matchexec:latest
+  ghcr.io/slamanna212/matchexec:latest
 ```
 
 ## Unraid App Store
