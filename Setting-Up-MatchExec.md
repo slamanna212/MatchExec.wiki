@@ -19,10 +19,9 @@ There is also a `docker-compose.yml` file in the repo that can be used.
 
 ## Unraid App Store
 
-https://forums.unraid.net/topic/57181-docker-faq/#comment-566084
+Coming Soon - https://forums.unraid.net/topic/57181-docker-faq/#comment-566084
 
 ## TrueNAS Version
 
-https://apps.truenas.com/getting-started/contributing-to-apps/
+After Unraid, This https://apps.truenas.com/getting-started/contributing-to-apps/
 
-## Proxmox?
