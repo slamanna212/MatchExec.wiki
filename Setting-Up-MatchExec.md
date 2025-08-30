@@ -4,7 +4,9 @@
 include assets for their bot
 ## Recommended Channel Setup
 
-# Docker Command
+# Running the app
+
+## Docker (Recomended)
 
 ```
 docker run -d \
@@ -17,11 +19,11 @@ docker run -d \
 ```
 There is also a `docker-compose.yml` file in the repo that can be used. 
 
-## Unraid App Store
+### Unraid App Store
 
 Coming Soon - https://forums.unraid.net/topic/57181-docker-faq/#comment-566084
 
-## TrueNAS Version
+### TrueNAS Version
 
-After Unraid, This https://apps.truenas.com/getting-started/contributing-to-apps/
+After Unraid, will do this https://apps.truenas.com/getting-started/contributing-to-apps/
 
