@@ -6,7 +6,16 @@ Welcome! You will need to setup an application in Discord and then add a bot to 
 
 
 ## Recommended Channel Setup
+You can setup channels however you want but if you are looking for a recommendation or good starting point, try the following. 
+
+### Discord Channels
+![Discord Channel Listing](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/DiscordScreenshots/qX27I2.png?raw=true)
+
+### MatchExec Settings
+![MatchExec Channel Page](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/WebScreenshots/Channels.png?raw=true)
+
 ## Bot Assets
+If you want a link to a correctly cropped version of the MatchExec logo for discord, [here you go!](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/DiscordLogo.png?raw=true)
 
 ---
 
