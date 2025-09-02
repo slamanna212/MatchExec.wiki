@@ -12,6 +12,7 @@ You will need to setup a Discord application and bot in the Discord Dev Portal. 
 5. When done the MatchExec Discord settings will save. 
 6. In Discord, rigth click your server's picture in the left menu and click Copy ID. Put this in for Guild ID.
 7. If you want to ping a specific role for new match announcements, open the roles list in the discord server settings. Right click the role you want to mention and click Copy ID. Paste it into the box under Announcement Role in MatchExec's Discord settings. 
+8. When you are done you should have AT LEAST Application ID, Bot Token, and Guild ID filled in. Announcement Role is optional. 
 
 ## Recommended Channel Setup
 You can setup channels however you want but if you are looking for a recommendation or good starting point, try the following. 
