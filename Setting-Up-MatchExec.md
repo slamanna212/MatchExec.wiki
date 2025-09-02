@@ -1,6 +1,10 @@
 # Getting started
+Welcome! You will need to setup an application in Discord and then add a bot to it. After that you need to run the app. That sounds like a lot, but this guide will walk you through the entire process seamlessly. 
 
 # Discord Setup
+
+
+
 ## Recommended Channel Setup
 ## Bot Assets
 
