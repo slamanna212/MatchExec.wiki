@@ -11,10 +11,12 @@ You will need to setup a Discord application and bot in the Discord Dev Portal. 
 Setup the Discord channels you will be using. You can setup channels however you want but if you are looking for a recommendation or good starting point, try the following. 
 
 ### Discord Channels
+
 ![Discord Channel Listing](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/DiscordScreenshots/qX27I2.png?raw=true)
 
 ### Web UI Settings
 We will be setting these later, once we actually install the app.
+
 ![MatchExec Channel Page](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/WebScreenshots/Channels.png?raw=true)
 
 ## Bot Assets
