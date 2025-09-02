@@ -2,8 +2,16 @@
 Welcome! You will need to setup an application in Discord and then add a bot to it. After that you need to run the app. That sounds like a lot, but this guide will walk you through the entire process seamlessly. 
 
 # Discord Setup
+You will need to setup a Discord application and bot in the Discord Dev Portal. Then you will need to turn on dev mode in Discord to grab some IDs. Lets dive in. 
 
-
+1. The [Discord.js Wiki](https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot) goes over creating your app and bot in detail. Take note of your application ID and Bot Token.
+2. Enable developer mode in Discord if not already enabled. [See here.](https://discord.com/developers/docs/activities/building-an-activity#step-0-enable-developer-mode)
+3. Put your Application ID and Bot Token in the MatchExec Discord settings and click Add Bot
+![MatchExec Discord Settings](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/WebScreenshots/DiscordSettings.png?raw=true)
+4. This will open discord, sign in if needed and add the bot to your server. 
+5. When done the MatchExec Discord settings will save. 
+6. In Discord, rigth click your server's picture in the left menu and click Copy ID. Put this in for Guild ID.
+7. If you want to ping a specific role for new match announcements, open the roles list in the discord server settings. Right click the role you want to mention and click Copy ID. Paste it into the box under Announcement Role in MatchExec's Discord settings. 
 
 ## Recommended Channel Setup
 You can setup channels however you want but if you are looking for a recommendation or good starting point, try the following. 
