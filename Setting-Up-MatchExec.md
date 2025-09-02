@@ -33,3 +33,11 @@ Coming Soon - https://forums.unraid.net/topic/57181-docker-faq/#comment-566084
 
 After Unraid, will do this https://apps.truenas.com/getting-started/contributing-to-apps/
 
+## Running from Source
+ 1. Clone the Repo
+ 2. Install Node24
+ 3. Install dependencies with `npm install`
+ 4. Build the app with `npm run build`
+ 5. Build the processes with `npm run build:processes`
+ 6. Run database migrations and seeding `npm run migrate`
+ 7. Start the app with `npm run prod:start`
