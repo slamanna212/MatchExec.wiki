@@ -51,8 +51,10 @@ After Unraid, will do this https://apps.truenas.com/getting-started/contributing
 Once you run the app for the first time you will be walked through a setup. When you get to the Discord Settings page, do the following. 
 
 1. Put your Application ID and Bot Token in the MatchExec Discord settings and click Add Bot
+
 ![MatchExec Discord Settings](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/WebScreenshots/DiscordSettings.png?raw=true)
-2. This will open discord, sign in if needed and add the bot to your server. 
+
+2. This will open discord, sign in if needed and add the bot to your server.
 3. When done the MatchExec Discord settings will save. 
 4. In Discord, rigth click your server's picture in the left menu and click Copy ID. Put this in for Guild ID.
 5. If you want to ping a specific role for new match announcements, open the roles list in the discord server settings. Right click the role you want to mention and click Copy ID. Paste it into the box under Announcement Role in MatchExec's Discord settings. 
