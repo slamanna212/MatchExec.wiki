@@ -11,7 +11,7 @@ You can setup channels however you want but if you are looking for a recommendat
 ### Discord Channels
 ![Discord Channel Listing](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/DiscordScreenshots/qX27I2.png?raw=true)
 
-### MatchExec Settings
+### Web UI Settings
 ![MatchExec Channel Page](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/WebScreenshots/Channels.png?raw=true)
 
 ## Bot Assets
