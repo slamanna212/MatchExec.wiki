@@ -15,7 +15,7 @@ Setup the Discord channels you will be using. You can setup channels however you
 ![Discord Channel Listing](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/DiscordScreenshots/qX27I2.png?raw=true)
 
 ### Web UI Settings
-We will be setting these later, once we actually install the app.
+*We will be setting these later, once we actually install the app.*
 
 ![MatchExec Channel Page](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/WebScreenshots/Channels.png?raw=true)
 
