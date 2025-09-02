@@ -63,7 +63,7 @@ Continue with the setup, setting channels. If you are following our example, ref
 ---
 
 # Running from Source
-This is not tested, and I will do my best to fix bugs, but I have only run Dev from source, not prod. 
+This is not tested, and I will do my best to fix bugs. I have only run Dev from source, not prod. 
 
  1. Clone the Repo
  2. Install Node24
