@@ -79,6 +79,6 @@ This is not tested, and I will do my best to fix bugs. I have only run Dev from 
 
 ---
 
-# I Ran Into Issues
+# If You Have Issues
  - **The app is not starting:** When the app first starts, or updates, the database file gets seeded, or filled, with information. If your disk is slow, this could take some time. Check the container's logs to see what it's doing.
  - Join our discord and post your issue in #support. You can get help, and we can improve this documentation and the apop. 
