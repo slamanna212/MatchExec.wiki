@@ -47,6 +47,17 @@ I have submitted the form to have MatchExec added to Unraid's Community Applicat
 
 After Unraid, will do this https://apps.truenas.com/getting-started/contributing-to-apps/
 
+# Running from Source
+*This is not tested.* 
+
+ 1. Clone the Repo
+ 2. Install Node24
+ 3. Install dependencies with `npm install`
+ 4. Build the app with `npm run build`
+ 5. Build the processes with `npm run build:processes`
+ 6. Run database migrations and seeding `npm run migrate`
+ 7. Start the app with `npm run prod:start`
+
 ---
 
 # First Time Config
@@ -66,19 +77,6 @@ Continue with the setup, setting channels. If you are following our example, ref
 
 ---
 
-# Running from Source
-*This is not tested.* 
-
- 1. Clone the Repo
- 2. Install Node24
- 3. Install dependencies with `npm install`
- 4. Build the app with `npm run build`
- 5. Build the processes with `npm run build:processes`
- 6. Run database migrations and seeding `npm run migrate`
- 7. Start the app with `npm run prod:start`
-
----
-
 # If You Have Issues
  - **The app is not starting:** When the app first starts, or updates, the database file gets seeded, or filled, with information. If your disk is slow, this could take some time. Check the container's logs to see what it's doing.
- - Join our [discord](https://discord.gg/X2khJC6mRx) and post your issue in #support. You can get help, and we can improve this documentation and the apop. 
+ - Join our [discord](https://discord.gg/X2khJC6mRx) and post your issue in #support. You can get help, and we can improve this documentation and the app. 
