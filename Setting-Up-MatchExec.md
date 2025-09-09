@@ -1,5 +1,9 @@
 # Getting started
-Welcome! You will need to setup an application in Discord and then add a bot to it. After that you need to run the app. That sounds like a lot, but this guide will walk you through the entire process seamlessly. 
+Welcome!
+
+You will need to setup an application in Discord and then add a bot to it. After that you need to run the app. 
+
+That sounds like a lot, but this guide will walk you through the entire process seamlessly. 
 
 # Discord Setup
 You will need to setup a Discord application and bot in the Discord Dev Portal. Then you will need to turn on dev mode in Discord to grab some IDs. Lets dive in. 
