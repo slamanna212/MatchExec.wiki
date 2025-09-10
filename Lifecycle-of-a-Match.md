@@ -46,6 +46,12 @@ Clicking the Assign Players button on a match's card opens this modal:
 
 ![Assign Players Modal](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/Wiki/MatchLifecycle/AssignPlayers.webp?raw=true)
 
+Each player that is signed up has a card. You can use the dropdown on each card to assign them to a team. On desktop you can also drag and drop. When players sign up, they default to the Reserve team.
+
+Under each team name is a Voice Channel drop down. You can assign any Voice channel you have setup on the Channels Page to each team. This will be used in notifications and embeds so each player knows here to go.
+
+Press Save Team Assignments to save choices.
+
 ---
 
 # Battle
