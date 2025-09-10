@@ -48,14 +48,32 @@ Clicking the Assign Players button on a match's card opens this modal:
 
 Each player that is signed up has a card. You can use the dropdown on each card to assign them to a team. On desktop you can also drag and drop. When players sign up, they default to the Reserve team.
 
+Each player's card has a map icon, enable it by clicking it. Each player that has this is a "Match Commander". Currently this only does something if the match has map codes set, it will PM these people the codes before each round. It will be used for more in the future.
+
 Under each team name is a Voice Channel drop down. You can assign any Voice channel you have setup on the Channels Page to each team. This will be used in notifications and embeds so each player knows here to go.
 
 Press Save Team Assignments to save choices.
+
+Click Start Battle on the match card to move the match into the Battle Stage, for when the match starts.
 
 ---
 
 # Battle
 
+When a match enters the Battle stage, a message goes out if enabled saying the match is starting and who is on what team, and what voice channel they should join.
+
+Anyone with the Match Commander role will get a PM with the first Map's code if Map Codes are set. 
+
+The match card will now have a button named Score. Pressing it will open the Scoring window
+
+![Scoring modal](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/Wiki/MatchLifecycle/Scoring.webp?raw=true)
+
+When the map is over, pick the team that won it. A message will go out in discord, if enabled, declaring the winner. Match Commanders will get the next map's map code. Do the same process for any remaining maps. 
+
+When the match is over, another Discord message goes out declaring a winner. The match then automatically moves to the Complete stage.
+
 ---
 
 # Complete
+
+When a match enters this stage, it moves from the Matches page to the History page. You can view its details and who won each map by clicking on the card. 
