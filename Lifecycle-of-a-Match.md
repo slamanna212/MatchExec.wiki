@@ -28,7 +28,8 @@ When a match enters the Gather stage the following happens:
 
 Players can now sign up for the match. When they do a message gets sent to any channel setup for signup events. 
 
-The match card on the matches page will now look like this: 
+The match card on the matches page will now look like this:
+
 ![Matches Card](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/WebScreenshots/MatchCard.png?raw=true)
 
 The Circle is 40% filled because we are in the Gather Stage, and info for the match is displayed. **You can click the card to view extra into about it.**
@@ -42,6 +43,7 @@ You can start assigning players to teams at this point, we will go over that nex
 Once a Match enters the Assign stage, the Match signup is closed, and the match embed is edited to say that sign-ups are closed. You can assign players in both the Gather and Assign stages. 
 
 Clicking the Assign Players button on a match's card opens this modal:
+
 ![Assign Players Modal](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/Wiki/MatchLifecycle/AssignPlayers.webp?raw=true)
 
 ---
