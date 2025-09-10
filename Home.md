@@ -14,6 +14,4 @@ Learn how to create a match, assign players, start a match, and score it. [Match
 
 ---
 
-# Info
-[![Dev Docker Builds](https://github.com/slamanna212/MatchExec/actions/workflows/docker-build.yml/badge.svg)](https://github.com/slamanna212/MatchExec/actions/workflows/docker-build.yml)
 
