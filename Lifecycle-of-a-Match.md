@@ -1,5 +1,5 @@
 # Intro
-A match in MatchExec is broken down into 5 stages Create > Gather > Assign > Battle > Complete. The Circle at the top right of each match card shows its current stage. Each 20% of the circle filled is a stage of the match.
+A match in MatchExec is broken down into 5 stages: Create > Gather > Assign > Battle > Complete. The Circle at the top right of each match card shows its current stage. Each 20% of the circle filled is a stage of the match.
 
 We will go through each stage as we create and play a match.
 
@@ -22,11 +22,21 @@ Nothing else happens in the Create stage.
 
 # Gather
 
+When a match enters the Gather stage the following happens:
+ - An embed gets posted to any channel set with a thread with details for each map. It has a sign-up button for people to sign up for the match. 
+ - A Discord event is created and links to the Match embed full of info
+
+Players can now sign up for the match. When they do a message gets sent to any channel setup for signup events. 
+
+Once players start setting up you can start assigning them.
+
 
 
 ---
 
 # Assign
+
+![Assign Players Modal](https://github.com/slamanna212/MatchExec/blob/main/.github/assets/Wiki/MatchLifecycle/AssignPlayers.webp?raw=true)
 
 ---
 
