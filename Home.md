@@ -12,3 +12,8 @@ Want to jump right in? Go to the [Setup page.](https://github.com/slamanna212/Ma
 # How to Create and Manage a Match
 Learn how to create a match, assign players, start a match, and score it. [Match Lifecycle](https://github.com/slamanna212/MatchExec/wiki/Lifecycle-of-a-Match)
 
+---
+
+# Info
+[![Dev Docker Builds](https://github.com/slamanna212/MatchExec/actions/workflows/docker-build.yml/badge.svg)](https://github.com/slamanna212/MatchExec/actions/workflows/docker-build.yml)
+
