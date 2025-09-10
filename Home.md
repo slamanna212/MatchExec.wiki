@@ -9,8 +9,6 @@ Want to jump right in? Go to the [Setup page.](https://github.com/slamanna212/Ma
 
 ---
 
-# Information
-Coming Soon
+# How to Create and Manage a Match
+Learn how to create a match, assign players, start a match, and score it. [Match Lifecycle](https://github.com/slamanna212/MatchExec/wiki/Lifecycle-of-a-Match)
 
-## 5 Stages of a Match
-Created - Gather - Assign - Battle - Complete 
