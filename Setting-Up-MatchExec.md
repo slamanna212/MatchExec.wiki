@@ -45,7 +45,7 @@ There is also a `docker-compose.yml` file in the repo that can be used.
 
 ### Unraid App Store
 
-I have submitted the form to have MatchExec added to Unraid's Community Applications. I should hear more from them in about 48 hours. 
+Search MatchExec in the App Store
 
 ### TrueNAS Version
 
