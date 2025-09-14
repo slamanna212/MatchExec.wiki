@@ -9,7 +9,8 @@ That sounds like a lot, but this guide will walk you through the entire process 
 You will need to setup a Discord application and bot in the Discord Dev Portal. Then you will need to turn on dev mode in Discord to grab some IDs. Lets dive in. 
 
 1. The [Discord.js Wiki](https://discordjs.guide/preparations/setting-up-a-bot-application.html#creating-your-bot) goes over creating your app and bot in detail. Take note of your application ID and Bot Token.
-2. Enable developer mode in Discord if not already enabled. [See here.](https://discord.com/developers/docs/activities/building-an-activity#step-0-enable-developer-mode)
+2. Enable Privileged Intents (These wont be needed in the future)
+3. Enable developer mode in Discord if not already enabled. [See here.](https://discord.com/developers/docs/activities/building-an-activity#step-0-enable-developer-mode)
 
 ## Recommended Channel Setup
 Setup the Discord channels you will be using. You can setup channels however you want but if you are looking for a recommendation or good starting point, try the following. 
