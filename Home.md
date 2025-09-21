@@ -14,4 +14,8 @@ Learn how to create a match, assign players, start a match, and score it. [Match
 
 ---
 
+# How to Create and Manage a Tournament
+Learn how to create a match, assign players, start a tournament, and score it. [Tournament Lifecycle](https://github.com/slamanna212/MatchExec/wiki/Lifecycle-of-a-Tournament)
+
+---
 
