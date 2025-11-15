@@ -82,5 +82,5 @@ Continue with the setup, setting channels. If you are following our example, ref
 ---
 
 # If You Have Issues
- - **The app is not starting:** When the app first starts, or updates, the database file gets seeded, or filled, with information. If your disk is slow, this could take some time. Check the container's logs to see what it's doing.
+ - **Check the logs:** Any errors the app encounters will be recorded to the console logs. 
  - Join our [discord](https://discord.gg/X2khJC6mRx) and post your issue in #support. You can get help, and we can improve this documentation and the app. 
